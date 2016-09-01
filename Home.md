@@ -1,3 +1,5 @@
+
+***
 Welcome to the hataka.github.io wiki!
 <!--
 //# The largest heading
@@ -14,6 +16,8 @@ Welcome to the hataka.github.io wiki!
 - [ ] hakaka.io Pages index.html 二段組仕立て
 - [ ] hataka script フォルダー
 - [ ] hakaka.io Pages frame iframe
+
+***
 
 <!--
 //###### The smallest heading
