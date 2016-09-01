@@ -13,9 +13,9 @@ Welcome to the hataka.github.io wiki!
 
 
 ## ToDo
-- [ ] hakaka.io Pages index.html 二段組仕立て
-- [ ] hataka script フォルダー
-- [ ] hakaka.io Pages frame iframe
+- [x] ~~hakaka.io Pages index.html 二段組仕立て~~
+- [x] ~~hataka script フォルダー~~
+- [x] ~~hakaka.io Pages frame iframe~~ 出来ない
 
 ***
 
