@@ -6,20 +6,34 @@ Welcome to the hataka.github.io wiki!
 
 ## The second largest heading
 -->
+
+## Repository
+- [jquery.fn/cross-domain-ajax at master · padolsey-archive/jquery.fn](https://github.com/padolsey-archive/jquery.fn/tree/master/cross-domain-ajax)
+- [kolber/audiojs: A cross-browser javascript wrapper for the html5 audio tag](https://github.com/kolber/audiojs)
+- [padolsey-archive/jquery.fn: A collection of jQuery plugins](https://github.com/padolsey-archive/jquery.fn)
+- [SyntaxHighlighter](https://github.com/syntaxhighlighter)
+- [jquery/qunit: An easy-to-use JavaScript Unit Testing framework.](https://github.com/jquery/qunit)
+
 ## Memo
 
 ## Links
 - [hataka's Home Page](https://hataka.github.io/index.html)
 * [GitHub Help](https://help.github.com/categories/writing-on-github/)
 * [README.mdファイル。マークダウン記法まとめ | codechord](http://codechord.com/2012/01/readme-markdown/)
-
+* [ソースコードの装飾表示方法　SyntaxHighlighter](http://www.netyasun.com/syntaxhighlighter/)
+* [Loading external content with Ajax using jQuery and YQL | Christian Heilmann](http://www.christianheilmann.com/2010/01/10/loading-external-content-with-ajax-using-jquery-and-yql/)
+* [Reading binary data using jQuery Ajax – Henry Algus](http://www.henryalgus.com/reading-binary-files-using-jquery-ajax/)
+* [jQuery.ajaxで画像（バイナリ）データをダウンロードするには｜南房総ツーリング日記](http://ameblo.jp/touring/entry-11731108984.html)
+* [ほんっとにはじめてのHTML5とCSS3：（ちょっとメモ）SyntaxHighlighter 3.0.83 の使い方](http://honttoni.blog74.fc2.com/blog-entry-172.html)
 
 ## ToDo
 - [x] ~~hakaka.io Pages index.html 二段組仕立て~~
 - [x] ~~hataka script フォルダー~~
 - [x] ~~hakaka.io Pages frame iframe~~ 出来ない
+- [ ] javascript CodeViewer作成 (InternalDomain)
+- [ ] 動的 MenuBar
+ 
 
-***
 
 <!--
 //###### The smallest heading
