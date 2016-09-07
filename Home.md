@@ -13,7 +13,12 @@ Welcome to the hataka.github.io wiki!
 - [padolsey-archive/jquery.fn: A collection of jQuery plugins](https://github.com/padolsey-archive/jquery.fn)
 - [SyntaxHighlighter](https://github.com/syntaxhighlighter)
 - [jquery/qunit: An easy-to-use JavaScript Unit Testing framework.](https://github.com/jquery/qunit)
-
+- [PukiWiki](https://github.com/pukiwiki)
+- [JP Home · d3/d3 Wiki](https://github.com/d3/d3/wiki/JP-Home)
+- [gpjt/webgl-lessons: https://github.com/tparisi/webgl-lessons is now the officially maintained fork for this project](https://github.com/gpjt/webgl-lessons)
+- [WebGL Samples](https://github.com/WebGLSamples)
+- [KhronosGroup/WebGL: The Official Khronos WebGL Repository](https://github.com/KhronosGroup/WebGL)
+- [jquery/jquery: jQuery JavaScript Library](https://github.com/jquery/jquery)
 ## Memo
 
 ## Links
@@ -25,6 +30,7 @@ Welcome to the hataka.github.io wiki!
 * [Reading binary data using jQuery Ajax – Henry Algus](http://www.henryalgus.com/reading-binary-files-using-jquery-ajax/)
 * [jQuery.ajaxで画像（バイナリ）データをダウンロードするには｜南房総ツーリング日記](http://ameblo.jp/touring/entry-11731108984.html)
 * [ほんっとにはじめてのHTML5とCSS3：（ちょっとメモ）SyntaxHighlighter 3.0.83 の使い方](http://honttoni.blog74.fc2.com/blog-entry-172.html)
+* [SyntaxHighlighterの設定、カスタマイズ方法を解説。Crayonから乗換え、高速化にも最適 | エス技研](http://blog.s-giken.net/231.html)
 
 ## ToDo
 - [x] ~~hakaka.io Pages index.html 二段組仕立て~~
