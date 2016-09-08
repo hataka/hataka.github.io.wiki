@@ -19,6 +19,10 @@ Welcome to the hataka.github.io wiki!
 - [WebGL Samples](https://github.com/WebGLSamples)
 - [KhronosGroup/WebGL: The Official Khronos WebGL Repository](https://github.com/KhronosGroup/WebGL)
 - [jquery/jquery: jQuery JavaScript Library](https://github.com/jquery/jquery)
+- [cyokodog/jquery.utility-kit: 汎用性のあるちょい機能をまとめた jQuery プラグイン](https://github.com/cyokodog/jquery.utility-kit)
+- [eclipse/eclipse.platform.swt: Eclipse Platform project repository (eclipse.platform.swt)](https://github.com/eclipse/eclipse.platform.swt)
+- [Eclipse Foundation](https://github.com/eclipse)
+
 ## Memo
 
 ## Links
@@ -31,6 +35,9 @@ Welcome to the hataka.github.io wiki!
 * [jQuery.ajaxで画像（バイナリ）データをダウンロードするには｜南房総ツーリング日記](http://ameblo.jp/touring/entry-11731108984.html)
 * [ほんっとにはじめてのHTML5とCSS3：（ちょっとメモ）SyntaxHighlighter 3.0.83 の使い方](http://honttoni.blog74.fc2.com/blog-entry-172.html)
 * [SyntaxHighlighterの設定、カスタマイズ方法を解説。Crayonから乗換え、高速化にも最適 | エス技研](http://blog.s-giken.net/231.html)
+- [Microsoft WebMatrix - Designed for Git](https://www.microsoft.com/Web/webmatrix/git.aspx)
+- [Gitを使ったバージョン管理【Gitの基本】 | サルでもわかるGit入門 〜バージョン管理を使いこなそう〜 | どこでもプロジェクト管理バックログ](http://www.backlog.jp/git-guide/intro/intro1_1.html)
+
 
 ## ToDo
 - [x] ~~hakaka.io Pages index.html 二段組仕立て~~
