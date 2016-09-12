@@ -22,6 +22,7 @@ Welcome to the hataka.github.io wiki!
 - [cyokodog/jquery.utility-kit: 汎用性のあるちょい機能をまとめた jQuery プラグイン](https://github.com/cyokodog/jquery.utility-kit)
 - [eclipse/eclipse.platform.swt: Eclipse Platform project repository (eclipse.platform.swt)](https://github.com/eclipse/eclipse.platform.swt)
 - [Eclipse Foundation](https://github.com/eclipse)
+- [aterai/java-swing-tips: Contains samples of the Java Swing.](https://github.com/aterai/java-swing-tips)
 
 ## Memo
 
