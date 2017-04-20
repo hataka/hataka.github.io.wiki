@@ -26,6 +26,7 @@ Welcome to the hataka.github.io wiki!
 - [Google Drive](https://github.com/googledrive)
 
 ## Memo
+- [githubでリポジトリを削除する方法 - Qiita](http://qiita.com/PlanetMeron/items/4d164eff7bff2243cf06)
 
 ## Links
 - [hataka's Home Page](https://hataka.github.io/index.html)
