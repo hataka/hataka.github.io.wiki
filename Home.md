@@ -10,6 +10,8 @@ Welcome to the hataka.github.io wiki!
 ## Repository
 ### Apache
 - [The Apache Software Foundation](https://github.com/apache)
+- [apache/flex-utilities: Mirror of Apache Flex utilities](https://github.com/apache/flex-utilities)
+- [rimerosolutions/ant-git-tasks: Ant tasks for Git with JGit](https://github.com/rimerosolutions/ant-git-tasks)
 ### javascript
 - [jquery.fn/cross-domain-ajax at master · padolsey-archive/jquery.fn](https://github.com/padolsey-archive/jquery.fn/tree/master/cross-domain-ajax)
 - [kolber/audiojs: A cross-browser javascript wrapper for the html5 audio tag](https://github.com/kolber/audiojs)
